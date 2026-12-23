@@ -1,994 +1,817 @@
 <!DOCTYPE html>
 <html lang="en">
-
   <head>
-
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="author" content="Surani Matharaarachchi">
-    <meta name="keywords" content="datascience,statistics,phd,surani,matharaarachchi,personal website,webdesign,portfolio,website" />
-    <meta name="description" content="Surani Matharaarachchi Personal Website" />
-    <meta property="og:title" content="Surani Matharaarachchi Personal Website" />
-
-    <title>Surani Matharaarachchi Personal Website</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Custom fonts for this template -->
-    <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:100,200,300,400,500,600,700,800,900" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i" rel="stylesheet">
-    <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet">
-    <link href="vendor/devicons/css/devicons.min.css" rel="stylesheet">
-    <link href="vendor/simple-line-icons/css/simple-line-icons.css" rel="stylesheet">
-
-    <!-- Custom styles for this template -->
-    <link href="css/resume.min.css" rel="stylesheet">
-
+    <meta name="description" content="Surani Matharaarachchi, PhD — Data Scientist at Fortra and Adjunct Professor at the University of Victoria and New York Institute of Technology. Research, publications, teaching and professional experience.">
+    <meta property="og:title" content="Surani Matharaarachchi, PhD">
+    <title>Surani Matharaarachchi, PhD | Data Science &amp; Statistical Machine Learning</title>
+    <style>
+:root {
+  --page: #fdfcf9;
+  --ink: #262a2c;
+  --muted: #626568;
+  --rule: #d8d8d0;
+  --link: #205369;
+  --heading: #192c36;
+  --body: "Segoe UI", Arial, sans-serif;
+  --serif: Georgia, "Times New Roman", serif;
+  --measure: 1050px;
+}
+*,*::before,*::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 82px; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 16px/1.75 var(--body); }
+a { color: var(--link); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { color: #0b384a; }
+a:focus-visible,summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
+p { margin: 0 0 14px; }
+ul { margin: 7px 0 14px; padding-left: 19px; }
+li+li { margin-top: 5px; }
+h1,h2,h3,h4 { margin: 0; line-height: 1.35; }
+h1,h2 { font-family: var(--serif); color: var(--heading); font-weight: 400; letter-spacing: -.025em; }
+h1 { font-size: clamp(2.12rem, 4.2vw, 3.05rem); line-height: 1.12; margin: 0 0 11px; }
+h2 { font-size: 1.7rem; }
+h3,h4 { font-family: var(--body); color: var(--heading); font-weight: 650; }
+h3 { font-size: 1.12rem; margin-bottom: 12px; }
+h4 { font-size: 1rem; margin-bottom: 5px; }
+.wrap { width: calc(100% - 90px); max-width: var(--measure); margin: auto; }
+.skip { position: absolute; top: -70px; left: 12px; background: white; padding: 10px; z-index: 10; }
+.skip:focus { top: 8px; }
+.site-header { position: sticky; top: 0; z-index: 5; background: var(--page); border-bottom: 1px solid var(--rule); }
+.header-inner { min-height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: center; }
+.nav a, .nav-cv { font-size: .86rem; font-weight: 500; color: var(--ink); text-decoration: none; }
+.nav a:hover, .nav-cv:hover { color: var(--link); text-decoration: underline; }
+.nav-cv { color: var(--link); white-space: nowrap; }
+.intro { padding: 58px 0 43px; }
+.intro-grid { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 57px; align-items: start; }
+.profile { padding-top: 4px; }
+.profile-photo { position: relative; aspect-ratio: 4 / 5; width: 100%; background: #f0efeb; border: 1px solid var(--rule); overflow: hidden; }
+.photo-placeholder { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; color: var(--muted); text-align: center; font-size: .87rem; }
+.photo-placeholder small { font-size: .7rem; overflow-wrap: anywhere; }
+.profile-photo img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; background: var(--page); }
+.profile-photo img[hidden] { display: none; }
+.profile-place { margin-top: 14px; font-size: .82rem; color: var(--muted); }
+.profile-contact { margin-top: 25px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.profile-contact h2 { font: 600 .86rem/1.5 var(--body); color: var(--heading); margin-bottom: 9px; letter-spacing: 0; }
+.profile-links { display: flex; flex-direction: column; gap: 3px; font-size: .89rem; align-items: flex-start; }
+.profile-links a { text-decoration: none; }
+.profile-links a:hover { text-decoration: underline; }
+.intro-position { color: var(--muted); font-size: 1.06rem; margin-bottom: 25px; }
+.intro-copy .bio { max-width: 750px; }
+.bio p { font-size: .98rem; line-height: 1.78; margin: 0 0 16px; }
+.bio p:last-child { margin-bottom: 0; }
+.content-section { padding: 31px 0 42px; }
+.section-grid { display: grid; grid-template-columns: 200px minmax(0,1fr); column-gap: 57px; border-top: 1px solid var(--rule); padding-top: 29px; }
+.section-title { margin-top: 0; }
+.section-body { min-width: 0; }
+.subsection { margin-top: 29px; scroll-margin-top: 82px; }
+.subsection:first-child { margin-top: 0; }
+.subsection-title { font-size: 1.13rem; margin: 0 0 17px; font-weight: 650; }
+.topics { font-size: .88rem; color: var(--muted); margin-bottom: 0; }
+.year-group { display: grid; grid-template-columns: 53px minmax(0,1fr); gap: 18px; margin: 0; padding: 16px 0; border-top: 1px solid var(--rule); }
+.year-group > h3 { color: var(--muted); padding-top: 1px; letter-spacing: 0; font-weight: 500; font-variant-numeric: tabular-nums; font-size: .9rem; }
+.publication { padding: 0; margin: 0 0 21px; }
+.publication:last-child { margin-bottom: 0; }
+.publication h4 { font-size: 1.02rem; font-weight: 600; line-height: 1.55; }
+.publication h4 a { color: var(--heading); text-decoration: none; }
+.publication h4 a:hover { text-decoration: underline; color: var(--link); }
+.publication .authors,.venue { color: var(--muted); font-size: .87rem; line-height: 1.55; margin: 4px 0; }
+.publication .authors strong { color: var(--ink); font-weight: 650; }
+.venue { font-style: italic; }
+.resource-links { display: flex; flex-wrap: wrap; align-items: center; column-gap: 15px; row-gap: 3px; margin-top: 5px; }
+.resource { color: var(--link); font-weight: 500; font-size: .82rem; text-decoration: none; }
+.resource:hover { text-decoration: underline; }
+.small,.meta { color: var(--muted); font-size: .9rem; }
+.timeline { margin: 0; }
+.timeline-item { display: grid; grid-template-columns: 137px minmax(0,1fr); gap: 2px 18px; padding: 17px 0; border-top: 1px solid var(--rule); }
+.timeline-item .date { grid-column: 1; grid-row: span 4; color: var(--muted); font-size: .81rem; line-height: 1.6; }
+.timeline-item h3 { grid-column: 2; font-size: 1.02rem; margin: 0; }
+.timeline-item h3 a { color: var(--heading); text-decoration: none; }
+.timeline-item h3 a:hover { text-decoration: underline; }
+.timeline-item .role-title { grid-column: 2; margin: 0; font-size: .96rem; color: var(--ink); font-weight: 500; }
+.timeline-item > p:not(.role-title), .timeline-item details { grid-column: 2; margin: 0; font-size: .92rem; }
+.timeline-item details { margin-top: 6px; }
+summary { cursor: pointer; color: var(--link); font-size: .84rem; }
+details[open] summary { margin-bottom: 8px; }
+.details-list { font-size: .9rem; line-height: 1.65; }
+.details-list .role-title { font-weight: 650; margin-top: 12px; }
+.edu-grid { display: grid; gap: 0; }
+.edu-card { display: grid; grid-template-columns: 137px minmax(0,1fr); gap: 3px 18px; border-top: 1px solid var(--rule); padding: 15px 0; }
+.edu-card .date { grid-column: 1; grid-row: span 6; color: var(--muted); font-size: .81rem; }
+.edu-card > :not(.date) { grid-column: 2; margin: 0; }
+.edu-card p { font-size: .9rem; }
+.course-list { display: grid; gap: 0; }
+.course { padding: 13px 0; border-top: 1px solid var(--rule); }
+.course h4 { margin-bottom: 3px; font-weight: 600; }
+.course p { margin: 0; }
+.table-wrap { overflow-x: auto; margin-bottom: 9px; }
+table { width: 100%; border-collapse: collapse; font-size: .86rem; text-align: left; }
+th,td { padding: 9px 12px 9px 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { border-top: 1px solid var(--rule); color: var(--heading); font-weight: 650; }
+.talk { margin-bottom: 15px; }
+.talk:last-child { margin-bottom: 0; }
+.talk h4 { font-weight: 600; line-height: 1.5; }
+.talk p { color: var(--muted); font-size: .87rem; margin: 3px 0; }
+.service-grid { display: grid; gap: 25px; }
+.service-card ul { margin: 0 0 10px; }
+.service-card li { font-size: .93rem; margin-bottom: 6px; }
+.service-card h4 { margin: 16px 0 7px; }
+footer { border-top: 1px solid var(--rule); font-size: .82rem; color: var(--muted); padding: 20px 0; }
+footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+footer a { text-decoration: none; }
+@media(max-width: 900px) {
+ .wrap { width: calc(100% - 50px); }
+ .intro-grid,.section-grid { grid-template-columns: 160px minmax(0,1fr); column-gap: 32px; }
+ .header-inner { padding: 12px 0; }
+ .nav { gap: 6px 16px; }
+}
+@media(max-width: 650px) {
+ .wrap { width: calc(100% - 36px); }
+ .site-header { position: static; }
+ html { scroll-padding-top: 12px; }
+ .subsection { scroll-margin-top: 12px; }
+ .header-inner { flex-wrap: wrap; justify-content: flex-start; gap: 8px 14px; }
+ .nav { gap: 6px 15px; }
+ .nav a,.nav-cv { font-size: .8rem; }
+ .intro { padding: 28px 0; }
+ .intro-grid { display: flex; flex-direction: column; gap: 21px; }
+ .profile { display: grid; grid-template-columns: 105px 1fr; grid-template-rows: auto auto; column-gap: 15px; width: 100%; }
+ .profile-photo { grid-row: 1 / 3; }
+ .profile-photo { aspect-ratio: 4 / 5; }
+ .profile-place { margin-top: 0; }
+ .profile-contact { border: 0; margin-top: 0; padding: 4px 0 0; }
+ .profile-contact h2 { display: none; }
+ .profile-links { flex-direction: row; flex-wrap: wrap; gap: 4px 10px; font-size: .8rem; }
+ .intro-copy { width: 100%; }
+ .intro-position { margin-bottom: 17px; }
+ .section-grid { display: block; padding-top: 22px; }
+ .section-title { margin-bottom: 17px; }
+ .content-section { padding: 15px 0 25px; }
+ .year-group { gap: 8px; grid-template-columns: 43px minmax(0,1fr); }
+ .timeline-item,.edu-card { grid-template-columns: 1fr; gap: 4px; }
+ .timeline-item > *, .edu-card > *, .timeline-item .date, .edu-card .date { grid-column: 1 !important; grid-row: auto; }
+ .timeline-item .date,.edu-card .date { font-size: .79rem; }
+ th,td { min-width: 66px; }
+}
+@media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+ .site-header,.skip,footer,.profile-contact { display: none; }
+ body { background: white; color: black; }
+ .wrap { width: 100%; }
+ .intro,.content-section { padding: 12px 0; }
+ .intro-grid,.section-grid { grid-template-columns: 150px minmax(0,1fr); gap: 18px; }
+ .publication,.timeline-item,.edu-card { break-inside: avoid; }
+}
+</style>
   </head>
-
   <body id="page-top">
-
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
-      <a class="navbar-brand js-scroll-trigger" href="#page-top">
-        <span class="d-block d-lg-none">Start</span>
-        <span class="d-none d-lg-block">
-          <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="img/Surani.jpg" alt="">
-        </span>
-      </a>
-      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarSupportedContent">
-        <ul class="navbar-nav">
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#about">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#publications">Publications</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#education">Education</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#teaching">Teaching</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#experience">Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#talks">Presentations</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#interests">Interests</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#awards">Awards</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link js-scroll-trigger" href="#activities">Professional Activities</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="./Resources/cv/Surani_Academic_CV_General.pdf" target="_blank">CV</a>
-          </li>
-
-        </ul>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+          <a href="#teaching">Teaching</a>
+          <a href="#talks">Presentations</a>
+          <a href="#service">Service</a>
+        </nav>
+        <a class="nav-cv" href="./Resources/cv/Surani_Academic_CV_General.pdf" target="_blank" rel="noopener noreferrer">Curriculum vitae ↗</a>
       </div>
-    </nav>
-
-    <div class="container-fluid p-0">
-
-      <section class="resume-section p-3 p-lg-5 d-flex d-column" id="about">
-        <div class="my-auto">
-          <h1 class="mb-0 header-font">Surani
-            <span class="text-primary">Matharaarachchi</span>
-          </h1>
-          <br> 
-
- <p>
-  Welcome! I am a <strong>Data Scientist at 
-  <a href="https://www.fortra.com/" target="_blank" rel="noopener noreferrer">
-    Fortra
-  </a></strong> and an <strong>Adjunct Professor</strong> in the 
-  Department of Mathematics &amp; Statistics at the
-  <a href="https://www.uvic.ca/" target="_blank" rel="noopener noreferrer">
-    University of Victoria (UVic)
-  </a>, British Columbia, Canada. Previously, I served as an
-  Assistant Professor of Data Science at the New York Institute
-  of Technology (NYIT), Vancouver.
-</p>
-
-<p>
-  I hold a PhD and an MSc in Statistics from the
-  <a href="https://umanitoba.ca/" target="_blank" rel="noopener noreferrer">
-    University of Manitoba
-  </a> and a BSc (Honours) in Statistics from the
-  <a href="https://www.sjp.ac.lk/" target="_blank" rel="noopener noreferrer">
-    University of Sri Jayewardenepura
-  </a>, Sri Lanka. My doctoral research, supervised by
-  <a href="https://www.samanmuthukumarana.com/"
-     target="_blank" rel="noopener noreferrer">
-    Prof. Saman Muthukumarana
-  </a>
-  and
-  <a href="https://www.csd.uwo.ca/people/faculty/bios/domaratzki.html"
-     target="_blank" rel="noopener noreferrer">
-    Dr. Mike Domaratzki
-  </a>,
-  focused on developing novel machine learning methodologies
-  for addressing class imbalance in classification tasks.
-  I subsequently completed a postdoctoral fellowship at the
-  University of Manitoba.
-</p>
-
-<p>
-  My research interests span statistical machine learning,
-  class imbalance, uncertainty quantification, interpretable AI,
-  and trustworthy machine learning, with applications in
-  cybersecurity and healthcare. I am also an
-  <strong>NVIDIA Deep Learning Institute (DLI) Certified
-  Instructor</strong> and University Ambassador.
-</p>
-
-<p>
-  With nearly a decade of experience across academia, industry,
-  and government, I bring together statistical foundations,
-  methodological research, and applied machine learning to
-  solve complex real-world problems. I am particularly passionate
-  about bridging the gap between statistical theory and modern AI,
-  developing solutions that are accurate, reliable, interpretable,
-  and impactful.
-</p> <br>       
-    
-    
-    <h4 class="mb-0 header-font">Contact</h2>
-
-    <p></p>You can connect with me using any of the platforms below.</p>
-
-          <ul class="list-inline list-social-icons mb-0">
-            <li class="list-inline-item">
-  <a href="mailto:smathara@nyit.edu">
-    <span class="fa-stack fa-lg">
-      <i class="fa fa-circle fa-stack-2x"></i>
-      <i class="fa fa-envelope fa-stack-1x fa-inverse"></i>
-    </span>
-  </a>
-</li>
-            <li class="list-inline-item">
-              <a href="https://scholar.google.com/citations?user=yhoDCisAAAAJ" target="_blank">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-graduation-cap fa-stack-1x fa-inverse"></i> <!-- Use graduation cap for Google Scholar -->
-                </span>
-              </a>
-            </li>
-            <li class="list-inline-item">
-              <a href="https://www.researchgate.net/profile/Surani-Matharaarachchi" target="_blank">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-user fa-stack-1x fa-inverse"></i>
-                </span>
-              </a>
-            </li>
-            <li class="list-inline-item">
-              <a href="https://www.linkedin.com/in/surani-matharaarachchi/">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-linkedin fa-stack-1x fa-inverse"></i>
-                </span>
-              </a>
-            </li>
-            <li class="list-inline-item">
-              <a href="https://github.com/suranim/">
-                <span class="fa-stack fa-lg">
-                  <i class="fa fa-circle fa-stack-2x"></i>
-                  <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-                </span>
-              </a>
-            </li>
-          </ul>
-          <br>
-          <p id="last-updated">Last updated: April 10, 2026</p>
-
-        <style>
-          #last-updated {
-            position: fixed;
-            bottom: 10px;      /* distance from bottom */
-            right: 15px;       /* distance from right */
-            font-size: 0.8em;  /* smaller font */
-            color: #555;       /* grey text */
-            background-color: rgba(255, 255, 255, 0.8); /* light background for readability */
-            padding: 3px 8px;
-            border-radius: 5px;
-          }
-        </style>
-
+    </header>
+    <main id="main">
+      <section id="about" class="intro">
+        <div class="wrap intro-grid">
+          <aside class="profile">
+            <div class="profile-photo">
+              <div class="photo-placeholder" aria-hidden="true">
+                <span>Profile photo</span>
+                <small>img/Surani.jpg</small>
+              </div>
+              <img src="img/Surani.jpg" alt="Portrait of Surani Matharaarachchi" onerror="this.hidden=true">
+            </div>
+            <div class="profile-place">British Columbia, Canada</div>
+            <div class="profile-contact">
+              <h2>Connect</h2>
+              <div class="profile-links" aria-label="Contact and professional profiles">
+                <a href="mailto:smathara@nyit.edu">Email</a>
+                <a href="https://scholar.google.com/citations?user=yhoDCisAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>
+                <a href="https://www.researchgate.net/profile/Surani-Matharaarachchi" target="_blank" rel="noopener noreferrer">ResearchGate</a>
+                <a href="https://www.linkedin.com/in/surani-matharaarachchi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="https://github.com/suranim/" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </aside>
+          <div class="intro-copy">
+            <h1>Surani Matharaarachchi, PhD</h1>
+            <p class="intro-position">Data Scientist · Adjunct Professor</p>
+            <div class="bio">
+              <p>Welcome! I am a <strong>Data Scientist at <a href="https://www.fortra.com/" target="_blank" rel="noopener noreferrer">Fortra</a></strong> and an <strong>Adjunct Professor</strong> in the Department of Mathematics &amp; Statistics at the <a href="https://www.uvic.ca/" target="_blank" rel="noopener noreferrer">University of Victoria (UVic)</a>, British Columbia, Canada. I also hold an Adjunct Professor appointment at the <a href="https://www.nyit.edu/" target="_blank" rel="noopener noreferrer">New York Institute of Technology (NYIT)</a>, where I previously served as an Assistant Professor of Data Science at the Vancouver campus.</p>
+              <p> I hold a PhD and an MSc in Statistics from the <a href="https://umanitoba.ca/" target="_blank" rel="noopener noreferrer"> University of Manitoba </a> and a BSc (Honours) in Statistics from the <a href="https://www.sjp.ac.lk/" target="_blank" rel="noopener noreferrer"> University of Sri Jayewardenepura </a>, Sri Lanka. My doctoral research, supervised by <a href="https://www.samanmuthukumarana.com/" target="_blank" rel="noopener noreferrer"> Prof. Saman Muthukumarana </a> and <a href="https://www.csd.uwo.ca/people/faculty/bios/domaratzki.html" target="_blank" rel="noopener noreferrer"> Dr. Mike Domaratzki </a>, focused on developing novel machine learning methodologies for addressing class imbalance in classification tasks. I subsequently completed a postdoctoral fellowship at the University of Manitoba. </p>
+              <p> My research interests span statistical machine learning, class imbalance, uncertainty quantification, interpretable AI, and trustworthy machine learning, with applications in cybersecurity and healthcare. I am also an <strong>NVIDIA Deep Learning Institute (DLI) Certified Instructor</strong> and University Ambassador. </p>
+              <p> With nearly a decade of experience across academia, industry, and government, I bring together statistical foundations, methodological research, and applied machine learning to solve complex real-world problems. I am particularly passionate about bridging the gap between statistical theory and modern AI, developing solutions that are accurate, reliable, interpretable, and impactful. </p>
+            </div>
+          </div>
         </div>
       </section>
-
-     
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="publications">
-        <div class="my-auto">
-          <h2 class="mb-5">Publications</h2>
-	<h3 class="mb-5">Peer-Reviewed Publications</h3>
-
-           <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://proceedings.mlr.press/v318/matharaarachchi26a.html">NLP-Assisted Case Identification and Interpretable Machine Learning for Long COVID Detection in Primary Care EMRs (2026) </a></h4>
-	<p> Matharaarachchi S., Domaratzki M., Katz A., Muthukumarana S. (2026) “NLP-Assisted Case Identification and Interpretable Machine Learning for Long COVID Detection in Primary Care EMRs” 39th Canadian Conference on Artificial Intelligence. </p>
-              <div>
-                <a href="https://proceedings.mlr.press/v318/matharaarachchi26a.html">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                 </a>               
-                <a href="./Resources/pdfs/nlp_longCOVID2026.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                  </a>
-                  <a href="./Resources/bib_files/nlp_long_covid2026.bib" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-                </a>
-              </div>
-              
+      <section class="content-section" id="research">
+        <div class="wrap section-grid">
+          <h2 class="section-title">Research</h2>
+          <div class="section-body">
+            <div id="interests" class="subsection">
+              <h3>Research interests</h3>
+              <p>My research spans machine learning, statistical learning, and computational statistics, with a focus on high-dimensional data analysis, classification, and algorithmic approaches. I develop Bayesian methods and deep-learning techniques—together with principled feature engineering, knowledge representation, and resampling—to handle class imbalance, anomaly detection, and outlier-robust modeling. I also work in NLP and sequential settings, building methods that remain interpretable and reliable under distributional shift. Much of my work targets healthcare and education, where I aim to bridge theory and practice by creating efficient, transparent models that deliver actionable insights in real-world deployments. </p>
+              <p class="topics">Statistical machine learning · Imbalanced learning · Bayesian modelling · Uncertainty quantification · Interpretable AI · Trustworthy machine learning · Cybersecurity · Healthcare AI · High-dimensional data analysis</p>
             </div>
-          </div>
-
-
-  <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://link.springer.com/article/10.1007/s41060-025-00885-x">Sequential Bayesian Estimation of the F1 Score Using the Dirichlet-Multinomial Model (2025)</a></h4>
-	<p> Matharaarachchi S., Turgeon M., Domaratzki M., Muthukumarana S. (2025). “Sequential Bayesian Estimation of the F1 Score Using the Dirichlet-Multinomial Model." International Journal of Data Science and Analytics.</p>          
-              <div>
-                <a href="https://link.springer.com/article/10.1007/s41060-025-00885-x">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                 </a>               
-                <a href="./Resources/pdfs/SeqBayesian2026.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                  </a>
-                  <a href="./Resources/bib_files/seqbayesian_2026.bib" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-                </a> 
-              </div>
-              
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://doi.org/10.23889/ijpds.v7i3.1924">Identifying people with post-COVID condition using linked, population-based administrative health data from Manitoba, Canada: prevalence and predictors in a cohort of COVID-positive individuals (2025)</a></h4>
-	<p> Katz, A., Ekuma, O., Enns, J., Cavett, T., Singer, A., Sanchez-Ramirez, D., Keynan, Y., Lix, Y., Walld, R., Yogendran, M., Nickel, N., Urquia, M., Star, L., Olafson, K., Logsetty, S., Spiwak, R., Waruk, J., Matharaarachichi, S. (2025) “Identifying people with post-COVID condition using linked, population-based administrative health data from Manitoba, Canada: prevalence and predictors in a cohort of COVID-positive individuals.” BMJ open, 15 (1), e087920. </p>
-              <div>
-                <a href="https://bmjopen.bmj.com/content/15/1/e087920.abstract">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                </a>               
-                <a href="./Resources/pdfs/postCOVID.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                  </a>
-                  <a href="./Resources/bib_files/2025-01-16T103528.699.bib" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-                </a>
-              </div>
-              
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://doi.org/10.1016/j.mlwa.2024.100597">Enhancing SMOTE for Imbalanced Data with Abnormal Minority Instances (2024)</a></h4>
-	<p> Matharaarachchi S., Domaratzki M., Muthukumarana S. (2024). “Enhancing SMOTE for Imbalanced Data with Abnormal Minority Instances.” Machine Learning with Applications.</p>          
-              <div>
-                <a href="https://doi.org/10.1016/j.mlwa.2024.100597">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                </a>               
-                <a href="./Resources/pdfs/SMOTE.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                </a>
-                <a href="./Resources/bib_files/S2666827024000732.bib" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-                </a>
-              </div>
-              
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://doi.org/10.2196/37984">Discovering long COVID symptom patterns: association rule mining and sentiment analysis in social media tweets (2022)</a></h4>
-	<p> Matharaarachchi S., Domaratzki M., Katz A., Muthukumarana S. (2022). “Discovering Long COVID Symptom Patterns: Association Rule Mining and Sentiment Analysis in Social Media Tweets.” JMIR Form Res. <p/>
-              <div>
-                <a href="https://doi.org/10.2196/37984">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                </a>               
-                <a href="./Resources/pdfs/LC_Tweets.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                </a>
-                <a href="./Resources/bib_files/T224035.603.bib" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-              </a>
-              </div>
-              
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://doi.org/10.1016/j.sleepe.2022.100041">Modeling and feature assessment of the sleep quality among chronic kidney disease patients (2022)</a></h4>
-	<p> Matharaarachchi S., Domaratzki M., Marasinghe C., Muthukumarana S., and Tennakoon V. (2022). “Modeling and Feature Assessment of the Sleep Quality among Chronic Kidney Disease Patients.” Sleep Epidemiology.</p>
-              <div>
-                <a href="https://doi.org/10.1016/j.sleepe.2022.100041">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                </a>               
-                <a href="./Resources/pdfs/CKD.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                </a>
-                <a href="./Resources/bib_files/S2667343622000221.bib" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-              </a>
-              </div>
-              
-            </div>
-          </div>
-
-	<div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://doi.org/10.7717/peerj-cs.1081">Minimizing features while maintaining performance in data classification problems (2022)</a></h4>
-	<p> Matharaarachchi S., Domaratzki M., Muthukumarana S. (2022). “Minimizing features while maintaining performance in data classification problems.” PeerJ Computer Science 8:e1081.
- </p>
-              <div>
-                <a href="https://github.com/SuraniM/PCLFS_Extended">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Code</button>
-                </a>  
-                <a href="https://doi.org/10.7717/peerj-cs.1081">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                </a>               
-                <a href="./Resources/pdfs/Minimizing_Features.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                </a>
-                <a href="./Resources/bib_files/T224207.794.bib" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-              </a>
-              </div>
-              
-            </div>
-          </div>
-
-	<div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://doi.org/10.23889/ijpds.v7i3.1924">A population data-driven approach to identifying ‘Long COVID’ cases in support of diagnosis and treatment (2022)</a></h4>
-	<p> Enns, J., Katz, A., Yogendran, M., Urquia, M., Muthukumarana S., Matharaarachchi, S., Singer, A., Nickel, N., Star, L., Cavett, T., Keynan, Y., Lix, L. and Sanchez-Ramirez, D. (2022) “A population data-driven approach to identifying ‘Long COVID’ cases in support of diagnosis and treatment.” International Journal of Population Data Science, 7(3). </p>
-              <div>
-                <a href="https://doi.org/10.23889/ijpds.v7i3.1924">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                </a>               
-                <a href="./Resources/pdfs/LC_PopulationDriven.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                  </a>
-                  <a href="./Resources/bib_files/T224331.298.bib" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-                </a>
-              </div>
-              
-            </div>
-          </div>
-
-     <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="https://doi.org/10.1016/j.mlwa.2021.100170">Assessing feature selection method performance with class imbalance data (2021)</a></h4>
-		<p> Matharaarachchi, S., M. Domaratzki, and S. Muthukumarana (2021). “Assessing feature selection method performance with class imbalance data.” Machine Learning with Applications. This paper was awarded with the Reproducibility Badge Initiative (RBI).</p>
-              <div>
-                <a href="https://doi.org/10.24433/CO.6033651.v1">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Code</button>
-                </a>  
-                <a href="https://doi.org/10.1016/j.mlwa.2021.100170">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Publisher link</button>
-                </a>               
-                <a href="./Resources/pdfs/AssessingFS.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">PDF</button>
-                </a>
-                <a href="./Resources/bib_files/S2666827021000852.bib" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">Bib</button>
-              </a>
-              </div>
-              
-            </div>
-          </div>
-
-        </div>
-<h3 class="mb-5">Manuscripts Under Review</h3>
-
-
-	<div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h4 class="mb-0 header-font"><a href="#">Deep-ExtSMOTE: Integrating Autoencoders for Advanced Mitigation of Class Imbalance in High-Dimensional Data Classification.</a></h4>
-	<p> Matharaarachchi S., M. Domaratzki, S. Muthukumarana. (2024). “Deep-ExtSMOTE: Integrating Autoencoders for Advanced Mitigation of Class Imbalance in High-Dimensional Data Classification.” Journal of Big Data Research.</p>
-             
-            </div>
-          </div>
-
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="education">
-        <div class="my-auto">
-          <h2 class="mb-5">Education</h2>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0"><a href="https://umanitoba.ca/">University of Manitoba</a></h3>
-              <div class="subheading mb-3">Doctor of Philosophy</div>
-              <div>Statistics</div>
-              <p> GPA: 4.13/4.5</p>
-              <p> <a href="https://mspace.lib.umanitoba.ca/items/471a9342-3831-47c6-a3f5-db40cce523db">Thesis: New Developments for Addressing Class Imbalance Issue in Classification Tasks.</a></p>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">September 2021 - November 2024</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0"><a href="https://umanitoba.ca/">University of Manitoba</a></h3>
-              <div class="subheading mb-3">Master of Sicence</div>
-              <div>Statistics</div>
-              <p> GPA: 4.33/4.5</p>
-              <p> <a href="https://mspace.lib.umanitoba.ca/items/3a64f151-8deb-4a0b-9e95-846ed23551c3">Thesis: Assessing feature selection methods and their performance in machine learning with imbalanced data.</a> </p>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">September 2019 - June 2021</span>
-            </div>
-          </div>
-
-          <div class="resume-item d-flex flex-column flex-md-row mb-5">
-            <div class="resume-content mr-auto">
-              <h3 class="mb-0"><a href="https://www.sjp.ac.lk/">University of Sri Jayawardenapura</a></h3>
-              <div class="subheading mb-3">Bachelor of Science (First Class) - Honors</div>
-              <div>Statistics (Special)</div>
-              <p> GPA: 3.8/4.0</p>
-              <p> First two years included coursework in Mathematics, Computer Science, and Statistics.</p> 
-              <p> Dissertation: Study on Parliamentary General Electoral Systems in Sri Lanka.</p>
-            </div>
-            <div class="resume-date text-md-right">
-              <span class="text-primary">November 2011 - December 2015</span>
-            </div>
-          </div>
-
-        </div>
-
-      </div>  
-    </section>
-
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="teaching">
-      <div class="resume-content mr-auto">
-        <h2 class="mb-5">Teaching</h2>
-
-        <h3 class="mb-5">As a Full-time Faculty</h3>
-
-        <!-- <h4 class="mb-0 header-font"><a href="./DTSC502-DescriptiveStat.html">DTSC 502 - Fundamental Probability and Statistics for Data Science </a></h4> -->
-        <h4 class="mb-0 header-font"><a href="">DTSC 502 - Fundamental Probability and Statistics for Data Science </a></h4>
-        <p>Fall 2025</p>
-        <h4 class="mb-0 header-font"><a href="">DTSC 610 - Programming for Data Science</a></h4>
-        <p>Fall 2025</p>
-        <br><br>
-
-        <h3 class="mb-5">As a Sessional Instructor</h3>
-
-        <h4 class="mb-0 header-font"><a href="./stat1150.html">STAT 1150 - Introduction to Basic Statistics and Computing </a></h4>
-        <p>Summer 2022</p>
-        <!-- <h4 class="mb-0 header-font"><a href="./data440.html">DATA 440 - Statistical Machine Learning</a></h4>
-        <p>April 2025</p>
-        <br><br> -->
-
-        <br><br>
-        <h3 class="mb-5">As a Teaching Assisstant</h3>
-
-      <table class="table">
-        <thead>
-          <tr>
-            <th>Year</th>
-            <th>Course</th>
-            <th>Term</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>2022</td>
-            <td>STAT 4150 - Bayesian Analysis and Computing</td>
-            <td>Fall 2022</td>
-          </tr>
-          <tr>
-            <td>2022</td>
-            <td>STAT 7270 - Bayesian Inference</td>
-            <td>Fall 2022</td>
-          </tr>
-          <tr>
-            <td>2022</td>
-            <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
-            <td>Winter 2022</td>
-          </tr>
-          <tr>
-            <td>2021</td>
-            <td>STAT 4150 - Bayesian Analysis and Computing</td>
-            <td>Fall 2021</td>
-          </tr>
-          <tr>
-            <td>2022</td>
-            <td>STAT 7270 - Bayesian Inference</td>
-            <td>Fall 2021</td>
-          </tr>
-          <tr>
-            <td>2021</td>
-            <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
-            <td>Fall 2021</td>
-          </tr>
-          <tr>
-            <td>2021</td>
-            <td>STAT 2000 - Basic Statistical Analysis 2</td>
-            <td>Summer 2021</td>
-          </tr>         
-          
-          <tr>
-            <td>2021</td>
-            <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
-            <td>Winter 2021</td>
-          </tr>
-          
-          <tr>
-            <td>2020</td>
-            <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
-            <td>Fall 2020</td>
-          </tr>
-          <tr>
-            <td>2020</td>
-            <td>STAT 4150 - Bayesian Analysis and Computing</td>
-            <td>Winter 2020</td>
-          </tr>
-          <tr>
-            <td>2022</td>
-            <td>STAT 7270 - Bayesian Inference</td>
-            <td>Winter 2020</td>
-          </tr>
-          <tr>
-            <td>2020</td>
-            <td>STAT 1000 - Basic Statistical Analysis 1 (n=2)</td>
-            <td>Winter 2020</td>
-          </tr>
-          <tr>
-            <td>2019</td>
-            <td>STAT 1000 - Basic Statistical Analysis 1</td>
-            <td>Fall 2019</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p class="table-note" style="font-size: 0.9em; color: gray; margin-top: 10px;">
-        Note: n = Number of sections conducted for the same course.
-      </p>
-      
-    </section>
-
-
-
-    <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="experience">
-        
-      <div class="my-auto">
-        <h2 class="mb-5">Experience</h2>
-
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0"><a href="https://vancouver.nyit.edu/">New York Institute of Technology (NYIT), Vancouver, BC, Canada.</a></h3>                         
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">August 2025 - Present</span>
-            
-          </div>
-        </div>
-        
-        <div class="mb-5">
-          <div class="subheading mb-3">Assistant Professor - Data Science</div>
-        
-
-        <ul>
-              <li>Develop and regularly update graduate-level data science and statistics curriculum; teach in-person (synchronous) and online (asynchronous) courses with applied, hands-on labs.</li>
-                  <li> Supervise and mentor graduate students on research and applied data science projects, supporting their academic development and career goals.</li>
-                    <li> Lead and participate in research collaborations in statistics and machine learning, integrating real-world datasets into teaching, and contributing to departmental and institutional initiatives.</li>
-              </li>
-            </ul>  
-</div>
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0"><a href="https://www.uvic.ca/">University of Victoria, Victoria, BC, Canada.</a></h3>                         
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">October 2025 - Present</span>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="subheading mb-3">Adjunct Professor - Mathematics and Statistics</div>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0"><a href="https://www.gov.mb.ca/">Government of Manitoba</a></h3>
-          </div> 
-
-          <div class="resume-date text-md-right">
-            <span class="text-primary">July 2022 - July 2025</span>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="subheading mb-3">Data Scientist, Department of Education and Early Childhood Learning (February 2024 - July 2025)</div>
-            <ul>
-              <li>Led the development of three public education data dashboards on the government website as part of a key government initiative, along with internal apps, using Power BI Desktop and Power BI Server to deliver streamlined, data-driven insights supporting decision-making in the education sector.</li>
-                  <li> Extracted, cleaned, and processed data from the Education Information System (EIS), an integrated database on Oracle and MSSQL, using SQL for ETL tasks and R and Python for advanced analysis and reporting.</li>
-                    <li> Conducted data analyses and fulfilled data requests using R, delivering customized insights to stakeholders and generating comprehensive provincial test reports to support policy review and data-driven decision-making in education.</li>
-              </li>
-            </ul>         
-           
-            <div class="subheading mb-3">Leader in Training (LTP), Data Science Stream (December 2022 - February 2024)</div>
-            <ul>
-              <li>Collaborated with multiple departments and agencies to support diverse projects, sharing expertise and aligning data-driven solutions with specific departmental needs. Served as an R support partner in the Data Science Practicum Program, contributing technical skills to enhance project outcomes.</li>
-                  <li> Engaged in a project to develop predictive models for property assessments using XGBoost, performing data cleaning, pre-processing, feature engineering, hyper-parameter tuning, and model fitting to achieve over 90% accuracy, ultimately reducing manual workload by approximately 75%.</li>
-                    <li> Evaluated the impact of COVID-19 on high school education outcomes, using regression models to quantify effects and identify the most vulnerable student groups through analysis of performance trends and demographic factors.</li>
-                    <li> Investigated the effects of heat waves on health-related illnesses using data from MCHP and Environment Canada, to identify patterns and correlations between extreme heat events using logistic regression models. These findings support public health responses and preventative measures for vulnerable populations.</li>
-              </li>
-            </ul>
-               
-          
-            <div class="subheading mb-3">STEP Student, Data Science Program (July 2022 - December 2022)</div>
-              <ul>
-                <li>Processed, cleansed, and verified the integrity of billing address data using Python NLP tools and data from Python REST services with the NRCAN API to extract geo-location information, reducing the need for manual address verification by 60%.
-                </li>
-              </ul>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0"><a href="https://umanitoba.ca/">University of Manitoba</a></h3>                         
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">September 2019 - Present</span>
-          </div>
-        </div>
-        <div class="mb-5">
-          <div class="subheading mb-3">Postdoctoral Researcher (January 2025 - August 2025)</div>
-            <ul>
-              <li>Practical Bayesian framework for estimating the F1 score with uncertainty, using a Dirichlet-Multinomial model and sequential updates. Designed for streaming and online learning environments, it enables interpretable, real-time performance monitoring without retraining, supporting robust evaluation in imbalanced data scenarios.</li>
-            </ul>   
-
-          <div class="subheading mb-3">Research Assisstant  (September 2019 - November 2024)</div>
-          <ul>
-            <li>Proposed advanced feature selection methods that outperform Recursive Feature Elimination (RFE) with SMOTE, achieving superior F1-scores in high-dimensional classification.</li>
-            <li>Applied association rule mining to detect Long COVID symptom patterns in over 1M social media records using Python’s NLP toolkit NLTK, uncovering key insights into symptom co-occurrence and progression. </li>
-            <li> Identified Long COVID patients in Manitoba by extracting symptoms from health data using NLP, machine learning, and resampling, achieving 0.95 sensitivity, 0.81 specificity, and a 0.94 AUC. This approach revealed 24.7% of cases as Long COVID—14 times the previously known cases. Collaborated with MCHP using their secure RAS platform for data analysis.</li>
-            <li> Developed 4 advanced SMOTE algorithms with self-developed code, using proximity-based, probabilistic, and Bayesian weighting mechanisms to address abnormal instances in minority classes. Applied in both simulated and real-world data, these methods improved representational accuracy for minority classes in highly imbalanced datasets.</li>
-            <li> Achieved a 25% improvement in average F1 Score with new Deep-ExtSMOTE by integrating autoencoders, Bayesian resampling, and tailored embeddings for continuous and categorical data in TensorFlow and Keras. This approach advanced class imbalance handling in high-dimensional data, with all computations were done on the Digital Research Alliance of Canada cluster.</li>
-            <li> Demonstrated strong independent research skills and effective time management by balancing complex algorithm development, data analysis, and publication efforts alongside full-time professional responsibilities, ensuring consistent progress and timely completion of all project milestones.</li>
-          </ul>
-        </div>
-
-
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0"><a href="https://www.winnipeg.ca/">City of Winnipeg, Manitoba</a></h3>                         
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">November 2020 - February 2021</span>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="subheading mb-3">Data Analytics Graduate Student Intern - Data Science</div>
-          <ul>
-            <li>Assessed the spread of COVID-19 by predicting infections, recoveries, and deaths using time series predictive and SEIR models, processing and cleansing data from publicly available sources, and integrating Python REST services to streamline data analysis and reporting. </li>
-          </ul>
-        </div>
-
-
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0">Self-Employed</h3>
-            <div class="subheading mb-3">Freelance Data Science Recruitment Consultant</div>                         
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">December 2023</span>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <ul>
-            <li>Provided freelance consulting services to Callia Inc. in Winnipeg, Canada, using expertise to offer feedback on the technical evaluation of data scientist candidates, conducting comprehensive test reviews, and collaborating with hiring managers for informed hiring decisions. </li>
-          </ul>
-        </div>
-
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0"><a href="https://tracxn.com/d/companies/ncinga-innovations/__nLfNIKg_OswvxaF9WbeLlfLRAFCNm6MoQrQVLRk7V5o#about-the-company">nCinga Innovations (Pvt) Limited, Colombo 07, Sri Lanka</a></h3>                         
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">September 2018 - July 2019</span>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="subheading mb-3">Data Scientist</div>
-          <ul>
-            <li> Led the data integration for successfully implementing a dashboard, an analytics tool, and a mobile app with the OLAP Druid database, achieving a 60% reduction in data processing time, optimizing database architecture, developing data models, and ensuring data integrity at every stage as part of a new initiative.</li>
-            <li> Provided structured layouts and design specifications for each tool to the designer and collaborated closely with software engineers and architects to ensure seamless integration and alignment with project goals.</li>
-            <li> Extracted data from MongoDB and Elasticsearch databases to perform daily reporting, using Kafka and Flink to streamline data processing workflows.</li>
-            <li> Led project coordination with client stakeholders and cross-functional teams, facilitating clear communication, aligning project goals, managing timelines, and ensuring deliverables met client expectations and quality standards.</li>
-          </ul>
-        </div>
-
-
-        <div class="resume-item d-flex flex-column flex-md-row mb-3">
-          <div class="resume-content mr-auto">
-            <h3 class="mb-0"><a href="https://www.duoworld.com/">Duo Software (Pvt) Limited, Colombo 02, Sri Lanka</a></h3>                        
-          </div>
-          <div class="resume-date text-md-right">
-            <span class="text-primary">September 2017 - September 2018</span>
-          </div>
-        </div>
-
-        <div class="mb-5">
-          <div class="subheading mb-3">Data & Report Analyst</div>
-          <ul>
-            <li> Led the backend development of interactive regression and time series widgets within a new dashboard, using Python to automate models for predicting future sales and trends. Integrated data from multiple sources to provide robust analytical insights and improve forecasting accuracy by 30%.</li>
-            <li> Implemented data warehouse and ETL processes with Pygrametl, managing and querying databases such as PostgreSQL, MySQL, Microsoft SQL Server, and BigQuery to enable efficient data storage, retrieval, and analysis.</li>
-            <li> Conducted unit testing and actively participated in the Quality Assurance process, identifying and resolving defects, collaborating with QA teams to improve test coverage, and ensuring the reliability and performance of application features before deployment.</li>
-            <li> Worked in an agile environment, collaborating closely with backend and frontend engineers, QA specialists, and project managers. Engaged in sprint planning, daily stand-ups, and retrospectives to ensure alignment, address challenges, and deliver high-quality features on schedule.</li>
-          </ul>
-        </div>
-
-
-
-      </div>
-    </section>
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="talks">
-        <div class="resume-content mr-auto">
-          <h2 class="mb-5">Presentations</h2>
-
-          <h3 class="mb-5">2025</h3>  
-
-          <h4 class="mb-0 header-font">Detecting Cyber Anomalies in IoT Traffic Using a Dirichlet–Mixture Bayesian Model (Poster).</h4>
-          <p> Cybersecurity Day 2025, New York Institute of Technology, Vancouver Campus.</p>
-          <div>
-            <a href="./Resources/posters/Poster_for_NYIT_Cyber_Day.pdf" target="_blank">
-            <button type="button" class="btn btn-outline-primary btn-sm">poster</button> </a>
-          </div>
-          <br>
-
-          <h4 class="mb-0 header-font">Enhancing Feature Selection Strategies for Imbalanced and High-dimensional Data.</h4>
-          <p> 65th ISI World Statistics Congress 2025, The Hague, Netherlands</p>
-          <div>
-            <a href="./Resources/slides/ISI_2025.pdf" target="_blank">
-            <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-          </div>
-          <br>
-
-          <h4 class="mb-0 header-font">Advanced Techniques for Mitigating Abnormal Instances and Class Imbalance in High-Dimensional Data Classification.</h4>
-          <p> Statistical Society of Canada (SSC) Annual Meeting 2025, Saskatchewan, Canada</p>
-          <div>
-            <a href="./Resources/slides/SSC_2025.pdf" target="_blank">
-            <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-          </div>
-          <br>
-
-          <h3 class="mb-5">2024</h3>
-
-          
-              <h4 class="mb-0 header-font">Uncovering Symptoms and Predicting Long COVID
-                Using Social Media Tweets and Clinical Notes Data: A Machine Learning Approach (Invited).</h4>
-	        <p> International Statistics Conference 2024 (ISC2024), Colombo, Sri Lanka. </p>
-          <div>
-            <a href="./Resources/slides/ISC_2024_Presentation_Session_2_Twitter_LC.pdf" target="_blank">
-              <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-          </div>
-          <br>        
-              <h4 class="mb-0 header-font">Deep-ExtSMOTE: Integrating Autoencoders for
-                Advanced Mitigation of Class Imbalance in High-Dimensional and Big Data Classification (Invited).</h4>
-	        <p> International Statistics Conference 2024 (ISC2024), Colombo, Sri Lanka. </p>
-        
-              <h4 class="mb-0 header-font">New Developments for Addressing Class Imbalance Issue in Classification Tasks.</h4>
-	        <p> PhD Theis Defense, Department of Statistics, Faculty of Graduate Studies, University of Manitoba. </p>
-              <div>
-                <a href="./Resources/slides/PhD_Defense_Presentation.pdf" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-              </div>
-              <br>
-              <h4 class="mb-0 header-font">Three Minute Thesis (3MT®).</h4>
-	        <p> Faculty of Graduate Studies, University of Manitoba.</p>
-              <div>
-                <a href="./Resources/slides/Slide.pdf" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-              </div>
-              <br>
-              <h4 class="mb-0 header-font">Machine Learning-based Identification of Long COVID Syndrome: Leveraging Encounter Notes Symptoms (Invited).</h4>
-	        <p> 4th International Conference on Future of Preventive Medicine & Public Health (Future of PMPH 2024).</p>
-              <div>
-                <a href="./Resources/slides/Future of PMPH.pdf" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-                  <a href="./Resources/slides/Future of PMPH 2024_Virtual Book.pdf" target="_blank">
-                    <button type="button" class="btn btn-outline-primary btn-sm">Presenter Bios</button> </a>
-              </div>
-              <br>
-              <h4 class="mb-0 header-font">Novel Approaches to Mitigate Abnormal Instances in Imbalanced Datasets - for Improved Classification Performance.</h4>
-	        <p> 2024 WNAR/IMS/Graybill Annual Meeting, Fort Collins, Colorado - Student Paper Competition presentation.</p>
-              <div>
-                <a href="./Resources/slides/WNAR_Presentation.pdf" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-              </div>
-              
-              <br>
-
-          <h3 class="mb-5">2023</h3>  
-
-          <h4 class="mb-0 header-font">Long COVID Prediction in Manitoba Using Clinical Notes Data: A Machine Learning Approach.</h4>
-          <p> CANSSI Show Case 2023</p>
-          <div>
-            <a href="./Resources/slides/CANSSI_Lightning_Talk_2023.pdf" target="_blank">
-            <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-            <a href="./Resources/slides/CANSSI-Showcase-2023-Lightning-Talks-Speakers.pdf" target="_blank">
-              <button type="button" class="btn btn-outline-primary btn-sm">Presenter Bios</button> </a>
-          </div>
-          <br>
-            <p> Data to Action Day 2023, organized by the Data Science Program, Government of Manitoba.</p>
-   
-            
-            <br>
-           
-          <h3 class="mb-5">2022</h3> 
-
-              <h4 class="mb-0 header-font">Discovering long COVID symptom patterns: Association rule mining in social media tweets.</h4>
-            <p> Statistical Society of Canada (SSC) Annual Meeting 2022.</p>
-            <div>
-            <a href="./Resources/slides/SSC2022_Presentation.pdf" target="_blank">
-              <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-            </div>
-            <br>
-           
-          <h3 class="mb-5">2021</h3> 
-
-              <h4 class="mb-0 header-font">Modeling and Inference with Feature Importance for Assessing the Quality of Sleep among Chronic Kidney Disease Patients.</h4>
-              <p> Joint Statistical Meetings (JSM) 2021.</p>
-              <div>
-              <a href="./Resources/slides/JSM2021_CKD_Presentation__5mins.pdf" target="_blank">
-                <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-              </div><br><div></div>
-              <h4 class="mb-0 header-font">Assessing Feature Selection Methods and Their Performance in High Dimensional Classification Problems.</h4>
-	        <p> MSc Theis Defense, Department of Statistics, Faculty of Graduate Studies, University of Manitoba. </p>
-              <div>
-                <a href="./Resources/slides/MSC Defense Talk.pdf" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
-              </div>
-              <br>
-              <div>
-                <h4 class="mb-0 header-font">Assessing Feature Selection Methods and their Performance in High-Dimensional Classification Problems.</h4>
-                <p> Statistical Society of Canada (SSC) Annual Meeting 2021.</p>
-                <a href="./Resources/slides/SSC2021_Presentation.pdf" target="_blank">
-                  <button type="button" class="btn btn-outline-primary btn-sm">slides</button> </a>
+            <div id="publications" class="subsection">
+              <h3 class="subsection-title">Peer-reviewed publications</h3>
+              <div class="year-group">
+                <h3>2026</h3>
+                <div>
+                  <article class="publication">
+                    <h4><a href="https://proceedings.mlr.press/v318/matharaarachchi26a.html" target="_blank" rel="noopener noreferrer">NLP-Assisted Case Identification and Interpretable Machine Learning for Long COVID Detection in Primary Care EMRs</a></h4>
+                    <p class="authors"><strong>Matharaarachchi S.</strong>, Domaratzki M., Katz A., Muthukumarana S.</p>
+                    <p class="venue">39th Canadian Conference on Artificial Intelligence.</p>
+                    <div class="resource-links">
+                      <a href="https://proceedings.mlr.press/v318/matharaarachchi26a.html" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/nlp_longCOVID2026.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/nlp_long_covid2026.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
                 </div>
-
-         
-        </div>
-    </section>
-
-    
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="interests">
-        <div class="my-auto">
-          <h2 class="mb-5">Research Interests</h2>
-          <p>My research spans machine learning, statistical learning, and computational statistics, with a focus on high-dimensional data analysis, classification, and algorithmic approaches. I develop Bayesian methods and deep-learning techniques—together with principled feature engineering, knowledge representation, and resampling—to handle class imbalance, anomaly detection, and outlier-robust modeling. I also work in NLP and sequential settings, building methods that remain interpretable and reliable under distributional shift. Much of my work targets healthcare and education, where I aim to bridge theory and practice by creating efficient, transparent models that deliver actionable insights in real-world deployments.
-            </p>
+              </div>
+              <div class="year-group">
+                <h3>2025</h3>
+                <div>
+                  <article class="publication">
+                    <h4><a href="https://link.springer.com/article/10.1007/s41060-025-00885-x" target="_blank" rel="noopener noreferrer">Sequential Bayesian Estimation of the F1 Score Using the Dirichlet-Multinomial Model</a></h4>
+                    <p class="authors"><strong>Matharaarachchi S.</strong>, Turgeon M., Domaratzki M., Muthukumarana S.</p>
+                    <p class="venue">International Journal of Data Science and Analytics.</p>
+                    <div class="resource-links">
+                      <a href="https://link.springer.com/article/10.1007/s41060-025-00885-x" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/SeqBayesian2026.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/seqbayesian_2026.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                  <article class="publication">
+                    <h4><a href="https://bmjopen.bmj.com/content/15/1/e087920.abstract" target="_blank" rel="noopener noreferrer">Identifying people with post-COVID condition using linked, population-based administrative health data from Manitoba, Canada: prevalence and predictors in a cohort of COVID-positive individuals</a></h4>
+                    <p class="authors">Katz, A., Ekuma, O., Enns, J., Cavett, T., Singer, A., Sanchez-Ramirez, D., Keynan, Y., Lix, Y., Walld, R., Yogendran, M., Nickel, N., Urquia, M., Star, L., Olafson, K., Logsetty, S., Spiwak, R., Waruk, J., Matharaarachichi, S.</p>
+                    <p class="venue">BMJ open, 15 (1), e087920.</p>
+                    <div class="resource-links">
+                      <a href="https://bmjopen.bmj.com/content/15/1/e087920.abstract" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/postCOVID.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/2025-01-16T103528.699.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="year-group">
+                <h3>2024</h3>
+                <div>
+                  <article class="publication">
+                    <h4><a href="https://doi.org/10.1016/j.mlwa.2024.100597" target="_blank" rel="noopener noreferrer">Enhancing SMOTE for Imbalanced Data with Abnormal Minority Instances</a></h4>
+                    <p class="authors"><strong>Matharaarachchi S.</strong>, Domaratzki M., Muthukumarana S.</p>
+                    <p class="venue">Machine Learning with Applications.</p>
+                    <div class="resource-links">
+                      <a href="https://doi.org/10.1016/j.mlwa.2024.100597" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/SMOTE.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/S2666827024000732.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="year-group">
+                <h3>2022</h3>
+                <div>
+                  <article class="publication">
+                    <h4><a href="https://doi.org/10.2196/37984" target="_blank" rel="noopener noreferrer">Discovering long COVID symptom patterns: association rule mining and sentiment analysis in social media tweets</a></h4>
+                    <p class="authors"><strong>Matharaarachchi S.</strong>, Domaratzki M., Katz A., Muthukumarana S.</p>
+                    <p class="venue">JMIR Form Res.</p>
+                    <div class="resource-links">
+                      <a href="https://doi.org/10.2196/37984" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/LC_Tweets.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/T224035.603.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                  <article class="publication">
+                    <h4><a href="https://doi.org/10.1016/j.sleepe.2022.100041" target="_blank" rel="noopener noreferrer">Modeling and feature assessment of the sleep quality among chronic kidney disease patients</a></h4>
+                    <p class="authors"><strong>Matharaarachchi S.</strong>, Domaratzki M., Marasinghe C., Muthukumarana S., and Tennakoon V.</p>
+                    <p class="venue">Sleep Epidemiology.</p>
+                    <div class="resource-links">
+                      <a href="https://doi.org/10.1016/j.sleepe.2022.100041" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/CKD.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/S2667343622000221.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                  <article class="publication">
+                    <h4><a href="https://doi.org/10.7717/peerj-cs.1081" target="_blank" rel="noopener noreferrer">Minimizing features while maintaining performance in data classification problems</a></h4>
+                    <p class="authors"><strong>Matharaarachchi S.</strong>, Domaratzki M., Muthukumarana S.</p>
+                    <p class="venue">PeerJ Computer Science 8:e1081.</p>
+                    <div class="resource-links">
+                      <a href="https://github.com/SuraniM/PCLFS_Extended" class="resource" target="_blank" rel="noopener noreferrer">Code</a>
+                      <a href="https://doi.org/10.7717/peerj-cs.1081" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/Minimizing_Features.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/T224207.794.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                  <article class="publication">
+                    <h4><a href="https://doi.org/10.23889/ijpds.v7i3.1924" target="_blank" rel="noopener noreferrer">A population data-driven approach to identifying ‘Long COVID’ cases in support of diagnosis and treatment</a></h4>
+                    <p class="authors">Enns, J., Katz, A., Yogendran, M., Urquia, M., Muthukumarana S., <strong>Matharaarachchi, S.</strong>, Singer, A., Nickel, N., Star, L., Cavett, T., Keynan, Y., Lix, L. and Sanchez-Ramirez, D.</p>
+                    <p class="venue">International Journal of Population Data Science, 7(3).</p>
+                    <div class="resource-links">
+                      <a href="https://doi.org/10.23889/ijpds.v7i3.1924" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/LC_PopulationDriven.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/T224331.298.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="year-group">
+                <h3>2021</h3>
+                <div>
+                  <article class="publication">
+                    <h4><a href="https://doi.org/10.1016/j.mlwa.2021.100170" target="_blank" rel="noopener noreferrer">Assessing feature selection method performance with class imbalance data</a></h4>
+                    <p class="authors"><strong>Matharaarachchi, S.</strong>, M. Domaratzki, and S. Muthukumarana</p>
+                    <p class="venue">Machine Learning with Applications. This paper was awarded with the Reproducibility Badge Initiative (RBI).</p>
+                    <div class="resource-links">
+                      <a href="https://doi.org/10.24433/CO.6033651.v1" class="resource" target="_blank" rel="noopener noreferrer">Code</a>
+                      <a href="https://doi.org/10.1016/j.mlwa.2021.100170" class="resource" target="_blank" rel="noopener noreferrer">Publication</a>
+                      <a href="./Resources/pdfs/AssessingFS.pdf" class="resource" target="_blank" rel="noopener noreferrer">PDF</a>
+                      <a href="./Resources/bib_files/S2666827021000852.bib" class="resource" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <h3 class="subsection-title subsection">Manuscripts under review</h3>
+              <article class="publication">
+                <h4>Adaptive Hierarchical Malware Family Classification Using Category Uncertainty and Probabilistic Fusion</h4>
+                <p class="authors">Mai N. G. B., Milani Fard A., Khanchi S., <strong>Matharaarachchi S.</strong></p>
+                <p class="venue">2027 · Big Data Mining and Analytics.</p>
+              </article>
+            </div>
+            <div class="subsection talks" id="talks">
+              <h3 class="subsection-title">Presentations</h3>
+              <div class="year-group">
+                <h3>2025</h3>
+                <div>
+                  <article class="talk">
+                    <h4>Detecting Cyber Anomalies in IoT Traffic Using a Dirichlet–Mixture Bayesian Model (Poster).</h4>
+                    <p>Cybersecurity Day 2025, New York Institute of Technology, Vancouver Campus.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/posters/Poster_for_NYIT_Cyber_Day.pdf" class="resource" target="_blank" rel="noopener noreferrer">Poster</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Enhancing Feature Selection Strategies for Imbalanced and High-dimensional Data.</h4>
+                    <p>65th ISI World Statistics Congress 2025, The Hague, Netherlands</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/ISI_2025.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Advanced Techniques for Mitigating Abnormal Instances and Class Imbalance in High-Dimensional Data Classification.</h4>
+                    <p>Statistical Society of Canada (SSC) Annual Meeting 2025, Saskatchewan, Canada</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/SSC_2025.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="year-group">
+                <h3>2024</h3>
+                <div>
+                  <article class="talk">
+                    <h4>Uncovering Symptoms and Predicting Long COVID Using Social Media Tweets and Clinical Notes Data: A Machine Learning Approach (Invited).</h4>
+                    <p>International Statistics Conference 2024 (ISC2024), Colombo, Sri Lanka.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/ISC_2024_Presentation_Session_2_Twitter_LC.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Deep-ExtSMOTE: Integrating Autoencoders for Advanced Mitigation of Class Imbalance in High-Dimensional and Big Data Classification (Invited).</h4>
+                    <p>International Statistics Conference 2024 (ISC2024), Colombo, Sri Lanka.</p>
+                  </article>
+                  <article class="talk">
+                    <h4>New Developments for Addressing Class Imbalance Issue in Classification Tasks.</h4>
+                    <p>PhD Thesis Defence, Department of Statistics, Faculty of Graduate Studies, University of Manitoba.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/PhD_Defense_Presentation.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Three Minute Thesis (3MT®).</h4>
+                    <p>Faculty of Graduate Studies, University of Manitoba.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/Slide.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Machine Learning-based Identification of Long COVID Syndrome: Leveraging Encounter Notes Symptoms (Invited).</h4>
+                    <p>4th International Conference on Future of Preventive Medicine &amp; Public Health (Future of PMPH 2024).</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/Future%20of%20PMPH.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                      <a href="./Resources/slides/Future%20of%20PMPH%202024_Virtual%20Book.pdf" class="resource" target="_blank" rel="noopener noreferrer">Presenter Bios</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Novel Approaches to Mitigate Abnormal Instances in Imbalanced Datasets - for Improved Classification Performance.</h4>
+                    <p>2024 WNAR/IMS/Graybill Annual Meeting, Fort Collins, Colorado - Student Paper Competition presentation.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/WNAR_Presentation.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="year-group">
+                <h3>2023</h3>
+                <div>
+                  <article class="talk">
+                    <h4>Long COVID Prediction in Manitoba Using Clinical Notes Data: A Machine Learning Approach.</h4>
+                    <p>CANSSI Show Case 2023</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/CANSSI_Lightning_Talk_2023.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                      <a href="./Resources/slides/CANSSI-Showcase-2023-Lightning-Talks-Speakers.pdf" class="resource" target="_blank" rel="noopener noreferrer">Presenter Bios</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <p>Data to Action Day 2023, organized by the Data Science Program, Government of Manitoba.</p>
+                  </article>
+                </div>
+              </div>
+              <div class="year-group">
+                <h3>2022</h3>
+                <div>
+                  <article class="talk">
+                    <h4>Discovering long COVID symptom patterns: Association rule mining in social media tweets.</h4>
+                    <p>Statistical Society of Canada (SSC) Annual Meeting 2022.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/SSC2022_Presentation.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <div class="year-group">
+                <h3>2021</h3>
+                <div>
+                  <article class="talk">
+                    <h4>Modeling and Inference with Feature Importance for Assessing the Quality of Sleep among Chronic Kidney Disease Patients.</h4>
+                    <p>Joint Statistical Meetings (JSM) 2021.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/JSM2021_CKD_Presentation__5mins.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Assessing Feature Selection Methods and Their Performance in High Dimensional Classification Problems.</h4>
+                    <p>MSc Thesis Defence, Department of Statistics, Faculty of Graduate Studies, University of Manitoba.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/MSC%20Defense%20Talk.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                  <article class="talk">
+                    <h4>Assessing Feature Selection Methods and their Performance in High-Dimensional Classification Problems.</h4>
+                    <p> Statistical Society of Canada (SSC) Annual Meeting 2021.</p>
+                    <div class="resource-links">
+                      <a href="./Resources/slides/SSC2021_Presentation.pdf" class="resource" target="_blank" rel="noopener noreferrer">Slides</a>
+                    </div>
+                  </article>
+                </div>
+              </div>
+            </div>
           </div>
-      </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="awards">
-        <div class="my-auto">
-          <h2 class="mb-5">Awards &amp; Recognition</h2>
-          <ul class="fa-ul mb-0">
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Vancouver Global Impact Research Grant (GIRG), New York Institute of Technology, 2026	</li> 
-            <li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Canadian Conference on Teaching Statistics (CanCOTS) 2025 Travel Award	</li> 
-            <li>
-               <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Nominated for a 2025 Manitoba Public Service Award - The Clerk’s Award for Innovation, Government of Manitoba 2025	</li>
-            <li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Outstanding research by a PhD student, Department of Statistics, University of Manitoba 2025	</li>
-            <li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Faculty of Graduate Studies Research Completion Scholarship, 2024	</li>
-            <li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-             	University of Manitoba Graduate Fellowships (UMGF), 2021-2025	</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Faculty of Graduate Studies Travel Award, 2024</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              WNAR Student Paper Travel Award, (USD 500) 2024</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              Manitoba Centre for Health Policy (MCHP) Scholarship, 2021–2022</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              2<sup>nd</sup>
-              Place - winning team of the Bison Transport Data Challenge, International Data Science NEXUS 2021</li>
-            <li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              3<sup>rd</sup>
-              Place - winner of BIRS “Cut to the Chase” video competition, Math Science Career Fair 2021</li>
-            <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              1<sup>st</sup>
-              Place - winning team of the Bold Data Challenge, International Data Science NEXUS 2020</li>
-	    <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-             	International Graduate Student Entrance Scholarship, 2019	</li>
-	    <li>
-              <i class="fa-li fa fa-trophy text-warning"></i>
-              1<sup>st</sup>
-              Place - winning team at the Inter-University Statistics Quiz competition, University of Colombo 2012</li>
-          </ul>
         </div>
       </section>
-
-      <section class="resume-section p-3 p-lg-5 d-flex flex-column" id="activities">
-        <div class="my-auto">
-          <h2 class="mb-5">Scholarly &amp; Professional Activities</h2>
-          <h3 class="mb-5">As a Volenteer Journal Peer Reviewer</h3>
-          <ul>
-	    <li>
-              Reviewer for Machine Learning with Applications, 2025.</li>
-            <li>
-                Reviewer for Journal of Medical Artificial Intelligence - JMAI, 2024.</li>
-                <li>
-                  Reviewer for Digital Health: Sage Journals, 2023.</li>
-             <li>
-              Reviewer for Journal of Informatics in Medicine Unlocked, 2022.</li>
-          </ul>
-        </br></br>
-
-        <h3 class="mb-5">Other Academic Contributions</h3>
-        <ul>
-          <li>
-                  Proposal Evaluation, Banff International Research Station (BIRS) 2025.</li>
-           <li>
-                  Session chair for Modern Approaches for Modelling High-Dimensional and structured Data at SSC 2025.</li>
-            <li>
-                  Invited session chair for Data Science and Machine Learning Insights for Data Classification at ISC 2024.</li>
-               <li>
-                  Tenure Track Search Committee Member, Department of Statistics, University of Manitoba, 2022.</li>
-               </ul>
+      <section class="content-section" id="experience">
+        <div class="wrap section-grid">
+          <h2 class="section-title">Career</h2>
+          <div class="section-body">
+            <h3>Professional experience</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="date">June 2026 – Present</div>
+                <h3><a href="https://www.fortra.com/" target="_blank" rel="noopener noreferrer">Fortra</a></h3>
+                <p class="role-title">Data Scientist II</p>
+                <p>Machine learning and statistical methods for cybersecurity applications.</p>
+              </article>
+              <article class="timeline-item">
+                <div class="date">November 2025 – Present</div>
+                <h3><a href="https://www.uvic.ca/" target="_blank" rel="noopener noreferrer">University of Victoria, Victoria, BC, Canada</a></h3>
+                <p class="role-title">Adjunct Professor - Mathematics and Statistics</p>
+              </article>
+              <article class="timeline-item">
+                <div class="date">2025 – Present</div>
+                <h3><a href="https://vancouver.nyit.edu/" target="_blank" rel="noopener noreferrer">New York Institute of Technology (NYIT), Vancouver, BC, Canada</a></h3>
+                <p class="role-title">Adjunct Professor <span class="meta">· Present</span></p>
+                <p class="role-title">Assistant Professor – Data Science <span class="meta">· August 2025 – July 2026</span></p>
+                <details class="career-detail">
+                  <summary>Role details</summary>
+                  <div class="details-list">
+                    <ul>
+                      <li>Developed and regularly updated graduate-level data science and statistics curriculum; taught in-person (synchronous) and online (asynchronous) courses with applied, hands-on labs.</li>
+                      <li> Supervised and mentored graduate students on research and applied data science projects, supporting their academic development and career goals.</li>
+                      <li> Led and participated in research collaborations in statistics and machine learning, integrating real-world datasets into teaching, and contributing to departmental and institutional initiatives.</li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="timeline-item">
+                <div class="date">July 2022 – July 2025</div>
+                <h3><a href="https://www.gov.mb.ca/" target="_blank" rel="noopener noreferrer">Government of Manitoba</a></h3>
+                <p class="role-title">Data Scientist, Department of Education and Early Childhood Learning (February 2024 - July 2025)</p>
+                <details class="career-detail">
+                  <summary>Role details</summary>
+                  <div class="details-list">
+                    <ul>
+                      <li>Led the development of three public education data dashboards on the government website as part of a key government initiative, along with internal apps, using Power BI Desktop and Power BI Server to deliver streamlined, data-driven insights supporting decision-making in the education sector.</li>
+                      <li> Extracted, cleaned, and processed data from the Education Information System (EIS), an integrated database on Oracle and MSSQL, using SQL for ETL tasks and R and Python for advanced analysis and reporting.</li>
+                      <li> Conducted data analyses and fulfilled data requests using R, delivering customized insights to stakeholders and generating comprehensive provincial test reports to support policy review and data-driven decision-making in education.</li>
+                    </ul>
+                    <p class="role-title">Leader in Training (LTP), Data Science Stream (December 2022 - February 2024)</p>
+                    <ul>
+                      <li>Collaborated with multiple departments and agencies to support diverse projects, sharing expertise and aligning data-driven solutions with specific departmental needs. Served as an R support partner in the Data Science Practicum Program, contributing technical skills to enhance project outcomes.</li>
+                      <li> Engaged in a project to develop predictive models for property assessments using XGBoost, performing data cleaning, pre-processing, feature engineering, hyper-parameter tuning, and model fitting to achieve over 90% accuracy, ultimately reducing manual workload by approximately 75%.</li>
+                      <li> Evaluated the impact of COVID-19 on high school education outcomes, using regression models to quantify effects and identify the most vulnerable student groups through analysis of performance trends and demographic factors.</li>
+                      <li> Investigated the effects of heat waves on health-related illnesses using data from MCHP and Environment Canada, to identify patterns and correlations between extreme heat events using logistic regression models. These findings support public health responses and preventative measures for vulnerable populations.</li>
+                    </ul>
+                    <p class="role-title">STEP Student, Data Science Program (July 2022 - December 2022)</p>
+                    <ul>
+                      <li>Processed, cleansed, and verified the integrity of billing address data using Python NLP tools and data from Python REST services with the NRCAN API to extract geo-location information, reducing the need for manual address verification by 60%. </li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="timeline-item">
+                <div class="date">September 2019 – August 2025</div>
+                <h3><a href="https://umanitoba.ca/" target="_blank" rel="noopener noreferrer">University of Manitoba</a></h3>
+                <p class="role-title">Postdoctoral Researcher (January 2025 - August 2025)</p>
+                <details class="career-detail">
+                  <summary>Role details</summary>
+                  <div class="details-list">
+                    <ul>
+                      <li>Practical Bayesian framework for estimating the F1 score with uncertainty, using a Dirichlet-Multinomial model and sequential updates. Designed for streaming and online learning environments, it enables interpretable, real-time performance monitoring without retraining, supporting robust evaluation in imbalanced data scenarios.</li>
+                    </ul>
+                    <p class="role-title">Research Assistant (September 2019 - November 2024)</p>
+                    <ul>
+                      <li>Proposed advanced feature selection methods that outperform Recursive Feature Elimination (RFE) with SMOTE, achieving superior F1-scores in high-dimensional classification.</li>
+                      <li>Applied association rule mining to detect Long COVID symptom patterns in over 1M social media records using Python’s NLP toolkit NLTK, uncovering key insights into symptom co-occurrence and progression. </li>
+                      <li> Identified Long COVID patients in Manitoba by extracting symptoms from health data using NLP, machine learning, and resampling, achieving 0.95 sensitivity, 0.81 specificity, and a 0.94 AUC. This approach revealed 24.7% of cases as Long COVID—14 times the previously known cases. Collaborated with MCHP using their secure RAS platform for data analysis.</li>
+                      <li> Developed 4 advanced SMOTE algorithms with self-developed code, using proximity-based, probabilistic, and Bayesian weighting mechanisms to address abnormal instances in minority classes. Applied in both simulated and real-world data, these methods improved representational accuracy for minority classes in highly imbalanced datasets.</li>
+                      <li> Achieved a 25% improvement in average F1 Score with new Deep-ExtSMOTE by integrating autoencoders, Bayesian resampling, and tailored embeddings for continuous and categorical data in TensorFlow and Keras. This approach advanced class imbalance handling in high-dimensional data, with all computations were done on the Digital Research Alliance of Canada cluster.</li>
+                      <li> Demonstrated strong independent research skills and effective time management by balancing complex algorithm development, data analysis, and publication efforts alongside full-time professional responsibilities, ensuring consistent progress and timely completion of all project milestones.</li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="timeline-item">
+                <div class="date">November 2020 – February 2021</div>
+                <h3><a href="https://www.winnipeg.ca/" target="_blank" rel="noopener noreferrer">City of Winnipeg, Manitoba</a></h3>
+                <p class="role-title">Data Analytics Graduate Student Intern - Data Science</p>
+                <details class="career-detail">
+                  <summary>Role details</summary>
+                  <div class="details-list">
+                    <ul>
+                      <li>Assessed the spread of COVID-19 by predicting infections, recoveries, and deaths using time series predictive and SEIR models, processing and cleansing data from publicly available sources, and integrating Python REST services to streamline data analysis and reporting. </li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="timeline-item">
+                <div class="date">December 2023</div>
+                <h3>Self-Employed</h3>
+                <p class="role-title">Freelance Data Science Recruitment Consultant</p>
+                <details class="career-detail">
+                  <summary>Role details</summary>
+                  <div class="details-list">
+                    <ul>
+                      <li>Provided freelance consulting services to Callia Inc. in Winnipeg, Canada, using expertise to offer feedback on the technical evaluation of data scientist candidates, conducting comprehensive test reviews, and collaborating with hiring managers for informed hiring decisions. </li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="timeline-item">
+                <div class="date">September 2018 – July 2019</div>
+                <h3><a href="https://tracxn.com/d/companies/ncinga-innovations/__nLfNIKg_OswvxaF9WbeLlfLRAFCNm6MoQrQVLRk7V5o#about-the-company" target="_blank" rel="noopener noreferrer">nCinga Innovations (Pvt) Limited, Colombo 07, Sri Lanka</a></h3>
+                <p class="role-title">Data Scientist</p>
+                <details class="career-detail">
+                  <summary>Role details</summary>
+                  <div class="details-list">
+                    <ul>
+                      <li> Led the data integration for successfully implementing a dashboard, an analytics tool, and a mobile app with the OLAP Druid database, achieving a 60% reduction in data processing time, optimizing database architecture, developing data models, and ensuring data integrity at every stage as part of a new initiative.</li>
+                      <li> Provided structured layouts and design specifications for each tool to the designer and collaborated closely with software engineers and architects to ensure seamless integration and alignment with project goals.</li>
+                      <li> Extracted data from MongoDB and Elasticsearch databases to perform daily reporting, using Kafka and Flink to streamline data processing workflows.</li>
+                      <li> Led project coordination with client stakeholders and cross-functional teams, facilitating clear communication, aligning project goals, managing timelines, and ensuring deliverables met client expectations and quality standards.</li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+              <article class="timeline-item">
+                <div class="date">September 2017 – September 2018</div>
+                <h3><a href="https://www.duoworld.com/" target="_blank" rel="noopener noreferrer">Duo Software (Pvt) Limited, Colombo 02, Sri Lanka</a></h3>
+                <p class="role-title">Data &amp; Report Analyst</p>
+                <details class="career-detail">
+                  <summary>Role details</summary>
+                  <div class="details-list">
+                    <ul>
+                      <li> Led the backend development of interactive regression and time series widgets within a new dashboard, using Python to automate models for predicting future sales and trends. Integrated data from multiple sources to provide robust analytical insights and improve forecasting accuracy by 30%.</li>
+                      <li> Implemented data warehouse and ETL processes with Pygrametl, managing and querying databases such as PostgreSQL, MySQL, Microsoft SQL Server, and BigQuery to enable efficient data storage, retrieval, and analysis.</li>
+                      <li> Conducted unit testing and actively participated in the Quality Assurance process, identifying and resolving defects, collaborating with QA teams to improve test coverage, and ensuring the reliability and performance of application features before deployment.</li>
+                      <li> Worked in an agile environment, collaborating closely with backend and frontend engineers, QA specialists, and project managers. Engaged in sprint planning, daily stand-ups, and retrospectives to ensure alignment, address challenges, and deliver high-quality features on schedule.</li>
+                    </ul>
+                  </div>
+                </details>
+              </article>
+            </div>
+            <div class="subsection" id="education">
+              <h3 class="subsection-title">Education</h3>
+              <div class="edu-grid">
+                <article class="edu-card">
+                  <div class="date">September 2021 – November 2024</div>
+                  <h4>PhD in Statistics</h4>
+                  <p><a href="https://umanitoba.ca/" target="_blank" rel="noopener noreferrer">University of Manitoba</a></p>
+                  <p> GPA: 4.13/4.5</p>
+                  <p> <a href="https://mspace.lib.umanitoba.ca/items/471a9342-3831-47c6-a3f5-db40cce523db" target="_blank" rel="noopener noreferrer">Thesis: New Developments for Addressing Class Imbalance Issue in Classification Tasks.</a></p>
+                </article>
+                <article class="edu-card">
+                  <div class="date">September 2019 – July 2021</div>
+                  <h4>MSc in Statistics</h4>
+                  <p><a href="https://umanitoba.ca/" target="_blank" rel="noopener noreferrer">University of Manitoba</a></p>
+                  <p> GPA: 4.33/4.5</p>
+                  <p> <a href="https://mspace.lib.umanitoba.ca/items/3a64f151-8deb-4a0b-9e95-846ed23551c3" target="_blank" rel="noopener noreferrer">Thesis: Assessing feature selection methods and their performance in machine learning with imbalanced data.</a> </p>
+                </article>
+                <article class="edu-card">
+                  <div class="date">November 2011 – December 2015</div>
+                  <h4>BSc (Honours) in Statistics · First Class</h4>
+                  <p><a href="https://www.sjp.ac.lk/" target="_blank" rel="noopener noreferrer">University of Sri Jayewardenepura</a></p>
+                  <p> GPA: 3.8/4.0</p>
+                  <p> First two years included coursework in Mathematics, Computer Science, and Statistics.</p>
+                  <p> Dissertation: Study on Parliamentary General Electoral Systems in Sri Lanka.</p>
+                </article>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
-
-    </div>
-
-    <!-- Bootstrap core JavaScript -->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Plugin JavaScript -->
-    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
-
-    <!-- Custom scripts for this template -->
-    <script src="js/resume.min.js"></script>
-
+      <section class="content-section" id="teaching">
+        <div class="wrap section-grid">
+          <h2 class="section-title">Teaching</h2>
+          <div class="section-body">
+            <h3>Courses taught</h3>
+            <div class="course-list">
+              <article class="course">
+                <h4>DTSC 502 - Fundamental Probability and Statistics for Data Science </h4>
+                <p class="meta">Fall 2025 · NYIT Vancouver</p>
+              </article>
+              <article class="course">
+                <h4>DTSC 610 - Programming for Data Science</h4>
+                <p class="meta">Fall 2025 · NYIT Vancouver</p>
+              </article>
+              <article class="course">
+                <h4><a href="./stat1150.html">STAT 1150 - Introduction to Basic Statistics and Computing </a></h4>
+                <p class="meta">Summer 2022 · University of Manitoba</p>
+              </article>
+            </div>
+            <div class="subsection">
+              <h3 class="subsection-title">Teaching assistantships</h3>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Year</th>
+                      <th>Course</th>
+                      <th>Term</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>2022</td>
+                      <td>STAT 4150 - Bayesian Analysis and Computing</td>
+                      <td>Fall 2022</td>
+                    </tr>
+                    <tr>
+                      <td>2022</td>
+                      <td>STAT 7270 - Bayesian Inference</td>
+                      <td>Fall 2022</td>
+                    </tr>
+                    <tr>
+                      <td>2022</td>
+                      <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
+                      <td>Winter 2022</td>
+                    </tr>
+                    <tr>
+                      <td>2021</td>
+                      <td>STAT 4150 - Bayesian Analysis and Computing</td>
+                      <td>Fall 2021</td>
+                    </tr>
+                    <tr>
+                      <td>2021</td>
+                      <td>STAT 7270 - Bayesian Inference</td>
+                      <td>Fall 2021</td>
+                    </tr>
+                    <tr>
+                      <td>2021</td>
+                      <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
+                      <td>Fall 2021</td>
+                    </tr>
+                    <tr>
+                      <td>2021</td>
+                      <td>STAT 2000 - Basic Statistical Analysis 2</td>
+                      <td>Summer 2021</td>
+                    </tr>
+                    <tr>
+                      <td>2021</td>
+                      <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
+                      <td>Winter 2021</td>
+                    </tr>
+                    <tr>
+                      <td>2020</td>
+                      <td>STAT 2000 - Basic Statistical Analysis 2 (n=2)</td>
+                      <td>Fall 2020</td>
+                    </tr>
+                    <tr>
+                      <td>2020</td>
+                      <td>STAT 4150 - Bayesian Analysis and Computing</td>
+                      <td>Winter 2020</td>
+                    </tr>
+                    <tr>
+                      <td>2020</td>
+                      <td>STAT 7270 - Bayesian Inference</td>
+                      <td>Winter 2020</td>
+                    </tr>
+                    <tr>
+                      <td>2020</td>
+                      <td>STAT 1000 - Basic Statistical Analysis 1 (n=2)</td>
+                      <td>Winter 2020</td>
+                    </tr>
+                    <tr>
+                      <td>2019</td>
+                      <td>STAT 1000 - Basic Statistical Analysis 1</td>
+                      <td>Fall 2019</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="meta">Note: n = Number of sections conducted for the same course.</p>
+            </div>
+            <div class="subsection">
+              <h3>NVIDIA Deep Learning Institute</h3>
+              <p>Certified Instructor and University Ambassador for the Fundamentals of Deep Learning program.</p>
+              <a href="https://www.nvidia.com/en-us/training/" class="resource" target="_blank" rel="noopener noreferrer">NVIDIA DLI</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="content-section" id="service">
+        <div class="wrap section-grid">
+          <h2 class="section-title">Professional service</h2>
+          <div class="section-body">
+            <div class="service-grid">
+              <div class="service-card" id="awards">
+                <h3>Awards &amp; recognition</h3>
+                <ul>
+                  <li>Vancouver Global Impact Research Grant (GIRG), New York Institute of Technology, 2026</li>
+                  <li>Canadian Conference on Teaching Statistics (CanCOTS) 2025 Travel Award</li>
+                  <li>Nominated for a 2025 Manitoba Public Service Award - The Clerk’s Award for Innovation, Government of Manitoba 2025</li>
+                  <li>Outstanding research by a PhD student, Department of Statistics, University of Manitoba 2025</li>
+                  <li>Faculty of Graduate Studies Research Completion Scholarship, 2024</li>
+                  <li>University of Manitoba Graduate Fellowships (UMGF), 2021-2025</li>
+                  <li>Faculty of Graduate Studies Travel Award, 2024</li>
+                  <li>WNAR Student Paper Travel Award, (USD 500) 2024</li>
+                  <li>Manitoba Centre for Health Policy (MCHP) Scholarship, 2021–2022</li>
+                  <li>2nd Place - winning team of the Bison Transport Data Challenge, International Data Science NEXUS 2021</li>
+                  <li>3rd Place - winner of BIRS “Cut to the Chase” video competition, Math Science Career Fair 2021</li>
+                  <li>1st Place - winning team of the Bold Data Challenge, International Data Science NEXUS 2020</li>
+                  <li>International Graduate Student Entrance Scholarship, 2019</li>
+                  <li>1st Place - winning team at the Inter-University Statistics Quiz competition, University of Colombo 2012</li>
+                </ul>
+              </div>
+              <div class="service-card" id="activities">
+                <h3>Scholarly &amp; professional activities</h3>
+                <h4>Journal peer review</h4>
+                <ul>
+                  <li> Reviewer for Machine Learning with Applications, 2025.</li>
+                  <li> Reviewer for Journal of Medical Artificial Intelligence - JMAI, 2024.</li>
+                  <li> Reviewer for Digital Health: Sage Journals, 2023.</li>
+                  <li> Reviewer for Journal of Informatics in Medicine Unlocked, 2022.</li>
+                </ul>
+                <h4>Other Academic Contributions</h4>
+                <ul>
+                  <li> Proposal Evaluation, Banff International Research Station (BIRS) 2025.</li>
+                  <li> Session chair for Modern Approaches for Modelling High-Dimensional and structured Data at SSC 2025.</li>
+                  <li> Invited session chair for Data Science and Machine Learning Insights for Data Classification at ISC 2024.</li>
+                  <li> Tenure Track Search Committee Member, Department of Statistics, University of Manitoba, 2022.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>© 2026 Surani Matharaarachchi</span>
+        <a href="#page-top">Back to top ↑</a>
+      </div>
+    </footer>
   </body>
-
-  <footer class="text-primary text-center text-white">
-    <div class="text-center p-3">
-      © 2025 by Surani Matharaarachchi.
-    </div>
-  </footer>
-
 </html>
